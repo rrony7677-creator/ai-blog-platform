@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/mongodb";
 import Blog from "@/models/Blog";
+import User from "@/models/User"; // eslint-disable-line @typescript-eslint/no-unused-vars
 
 export async function GET(
   req: NextRequest,

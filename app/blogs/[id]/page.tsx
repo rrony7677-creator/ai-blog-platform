@@ -1,5 +1,6 @@
 import { connectDB } from "@/lib/mongodb";
 import Blog from "@/models/Blog";
+import User from "@/models/User"; // eslint-disable-line @typescript-eslint/no-unused-vars
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Calendar, Eye } from "lucide-react";
