@@ -22,6 +22,11 @@ export default function HomePage() {
   );
 }
 
+// # {
+// #   "name": "Demo User",
+// #   "email": "demo@blogplatform.com",
+// #   "password": "demo123456"
+// # }
 
 // import Hero from "@/components/Hero";
 
